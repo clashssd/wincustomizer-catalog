@@ -1,16 +1,25 @@
-{
-  "catalog": "wincustomizer",
-  "version": 1,
-  "updated": "2026-12-19T10:05:00Z",
-  "entries": [
-    {
-      "id": "music-widget",
-      "name": "Music Widget",
-      "version": "0.1.0",
-      "type": "widget",
-      "description": "Frameless desktop music widget that mirrors any Windows music player over SMTC: 4 skins, 5 audio visualizers, custom photo/GIF/video covers, local track search, transparency, accent color and free resizing.",
-      "zip_url": "https://github.com/clashssd/wincustomizer-catalog/releases/download/v0.1.1/music-widget.zip",
-      "sha256": "c8b3d330fa6ed1abe22a17ea50c260cefc456ed1c6e2c3634b06465ea4eb30a1"
-    }
-  ]
+﻿{
+    "catalog":  "wincustomizer",
+    "version":  1,
+    "updated":  "2026-12-19T10:30:00Z",
+    "entries":  [
+                    {
+                        "id":  "music-widget",
+                        "name":  "Music Widget",
+                        "version":  "0.1.0",
+                        "type":  "widget",
+                        "description":  "Frameless desktop music widget that mirrors any Windows music player over SMTC: 4 skins, 5 audio visualizers, custom photo/GIF/video covers, local track search, transparency, accent color and free resizing.",
+                        "zip_url":  "https://github.com/clashssd/wincustomizer-catalog/releases/download/v0.1.1/music-widget.zip",
+                        "sha256":  "c8b3d330fa6ed1abe22a17ea50c260cefc456ed1c6e2c3634b06465ea4eb30a1"
+                    },
+                    {
+                        "id":  "clock-widget",
+                        "name":  "Clock Widget",
+                        "version":  "0.1.0",
+                        "type":  "widget",
+                        "description":  "Frameless desktop clock with 30 styles across 5 families (segment LED, digital, vertical stacked, analog faces, artistic). Optional date in 5 layouts, 12/24h, seconds, accent/ink colors, transparency, corner radius, font, always-on-top and free resizing.",
+                        "zip_url":  "https://github.com/clashssd/win-customizer/releases/download/v0.1.0/clock-widget.zip",
+                        "sha256":  "573cf24f1e4cae16d5c5bdc91771fae4ab2d93fb91eab320956899f1da467e0d"
+                    }
+                ]
 }
