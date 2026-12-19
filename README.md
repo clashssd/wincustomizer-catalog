@@ -13,7 +13,6 @@ https://raw.githubusercontent.com/clashssd/wincustomizer-catalog/main/catalog.js
 
 | Entry | Type | Version | Archive |
 |---|---|---|---|
-| `stub-ext` — Stub Extension | `feature` | 0.1.0 | [v0.1.0 stub-ext.zip](https://github.com/clashssd/wincustomizer-catalog/releases/download/v0.1.0/stub-ext.zip) |
 | `music-widget` — Music Widget | `widget` | 0.1.0 | [v0.1.1 music-widget.zip](https://github.com/clashssd/wincustomizer-catalog/releases/download/v0.1.1/music-widget.zip) |
 
 ### Music Widget
@@ -75,7 +74,6 @@ The extension manifest `id` must match the catalog entry `id`.
 
 ```
 c8b3d330fa6ed1abe22a17ea50c260cefc456ed1c6e2c3634b06465ea4eb30a1  music-widget.zip
-bbb201ee59021e54a6eb1d9d144a7901f1266b06ce01cdcc935ced2f64d663a7  stub-ext.zip (bundled copy in the plugin)
 ```
 
-The original `stub-ext` release asset (`v0.1.0`) is unchanged and remains pinned by its published hash.
+The early `stub-ext` demo extension was removed from the marketplace catalog (its v0.1.0 release asset stays only as historical record).
