@@ -17,9 +17,9 @@
                         "name":  "Clock Widget",
                         "version":  "0.1.0",
                         "type":  "widget",
-                        "description":  "Frameless desktop clock with 30 styles across 5 families (segment LED, digital, vertical stacked, analog faces, artistic). Optional date in 5 layouts, 12/24h, seconds, accent/ink colors, transparency, corner radius, font, always-on-top and free resizing.",
+                        "description":  "Frameless desktop clock with 84 styles across 9 families (segment, digital, vertical, analog, artistic, minimal, smartwatch, retro, neon). Optional date in 5 layouts, 12/24h, seconds, card on/off, accent/ink colors, transparency, corner radius, font, always-on-top and free resizing.",
                         "zip_url":  "https://github.com/clashssd/wincustomizer-catalog/releases/download/v0.2.0/clock-widget.zip",
-                        "sha256":  "10294498939f52525ea0d7d7b58e81cba5393ee32a8590b0bda57ce5af530ce4"
+                        "sha256":  "2b3e0db08ef78d81f7f14e447d83d5d4eed22a72283b16de56a3384020d93541"
                     }
                 ]
 }
