@@ -19,7 +19,7 @@
                         "type":  "widget",
                         "description":  "Frameless desktop clock with 30 styles across 5 families (segment LED, digital, vertical stacked, analog faces, artistic). Optional date in 5 layouts, 12/24h, seconds, accent/ink colors, transparency, corner radius, font, always-on-top and free resizing.",
                         "zip_url":  "https://github.com/clashssd/wincustomizer-catalog/releases/download/v0.2.0/clock-widget.zip",
-                        "sha256":  "573cf24f1e4cae16d5c5bdc91771fae4ab2d93fb91eab320956899f1da467e0d"
+                        "sha256":  "d8e67fca08637a9be7e44cda2f7c5dd1481c79e5c937eb3a5434b20804badacd"
                     }
                 ]
 }
