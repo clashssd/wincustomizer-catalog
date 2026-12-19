@@ -1,0 +1,16 @@
+{
+  "catalog": "wincustomizer",
+  "version": 1,
+  "updated": "2026-12-19T00:00:00Z",
+  "entries": [
+    {
+      "id": "stub-ext",
+      "name": "Stub Extension",
+      "version": "0.1.0",
+      "type": "feature",
+      "description": "Demo extension: writes a status heartbeat file. Proves the install, start, crash recovery and uninstall pipeline.",
+      "zip_url": "https://github.com/clashssd/wincustomizer-catalog/releases/download/v0.1.0/stub-ext.zip",
+      "sha256": "24b2075c0dbb1457b36ae37e06b664ee080c57fab11c42017f970350073e00dc"
+    }
+  ]
+}
